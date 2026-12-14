@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Parul University</h1>
+    <h2>Student Registration Form</h2>
+    <p>Department of Computer Science &amp; Engineering</p>
+    <hr>
+
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            Full Name: <input type="text" name="fullname" placeholder="Enter full name"><br><br>
+
+            Enrollment Number: <input type="text" name="enrollment"><br><br>
+
+            Email: <input type="email" name="email"><br><br>
+
+            Mobile Number: <input type="tel" name="mobile"><br><br>
+
+            Date of Birth: <input type="date" name="dob"><br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="other"> Other<br><br>
+
+            Address:<br>
+            <textarea name="address" rows="5" cols="55"></textarea>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            Branch:
+            <select name="branch">
+                <option value="">Select Branch</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>AI &amp; ML</option>
+            </select><br><br>
+
+            Semester:
+            <select name="semester">
+                <option>1st Semester</option>
+                <option>2nd Semester</option>
+                <option>3rd Semester</option>
+                <option>4th Semester</option>
+                <option>5th Semester</option>
+                <option selected>6th Semester</option>
+                <option>7th Semester</option>
+                <option>8th Semester</option>
+            </select><br><br>
+
+            Division: <input type="text" name="division" value="6CSE6"><br><br>
+
+            Technical Skills:<br>
+            <input type="checkbox" name="skills" value="HTML"> HTML
+            <input type="checkbox" name="skills" value="CSS"> CSS
+            <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+            <input type="checkbox" name="skills" value="Python"> Python
+            <input type="checkbox" name="skills" value="Java"> Java
+            <input type="checkbox" name="skills" value="SQL"> SQL<br><br>
+
+            GitHub Profile: <input type="url" name="github" placeholder="https://github.com/username"><br><br>
+
+            Upload Resume: <input type="file" name="resume">
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
